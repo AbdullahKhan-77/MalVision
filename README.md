@@ -3,8 +3,6 @@
 ### Binary-to-Image Malware Classification using CNNs
 
 **Author:** Abdullah Khan
-**Program:** BS Computer Science, FAST-NUCES Lahore
-**Category:** AI / Systems — Full-Stack Machine Learning Application
 
 ---
 
